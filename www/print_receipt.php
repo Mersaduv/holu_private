@@ -658,12 +658,14 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           position: relative;
           display: block;
           width: 100%;
-          height: auto;
+          height: 72px;
+          object-fit: cover;
+          object-position: top center;
         }
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: 8px;
+          margin-top: 6px;
           margin-bottom: 4px;
         }
         .header_details div:first-child{
