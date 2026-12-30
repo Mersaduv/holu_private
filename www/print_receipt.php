@@ -710,6 +710,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           </div>
 
           <hr style="border: 2px solid #2c5f59;"/>
+          <div style="margin-top:12px;text-align:center;">
+            <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" style="width:100%;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact;" />
+          </div>
 
         </main>
       </body>
