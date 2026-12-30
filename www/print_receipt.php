@@ -731,7 +731,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
             </div>
           </div>
 
-          <hr style="border: 2px solid #2c5f59;"/>
+          <!-- <hr style="border: 2px solid #2c5f59;"/> -->
 
         </main>
         <div class="cash-receipt-page"><img src="cash_receipt.jpeg" alt="Cash receipt"></div>
