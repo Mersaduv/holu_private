@@ -354,10 +354,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           }
         }
         @media print and (max-height: 170mm) {
-          .header_img {
-            top: -16px !important;
-            height: 52px !important;
-          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -660,9 +656,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
         .header_img{
           position: absolute;
-          top: -22px;
+          top: -10px;
           width: 100%;
-          height: 130px;
+          height: 200px;
           object-fit: fill;
         }
         .header_details{

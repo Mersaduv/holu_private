@@ -163,10 +163,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           }
         }
         @media print and (max-height: 170mm) {
-          .header_img {
-            top: -16px !important;
-            height: 52px !important;
-          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -463,9 +459,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
 
         .header_img{
           position: absolute;
-          top: -20px;
+          top: -7px;
           width: 100%;
-          height: 120px;
+          height: 180px;
           object-fit: fill;
         }
         .header_details{
@@ -795,10 +791,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           }
         }
         @media print and (max-height: 170mm) {
-          .header_img {
-            top: -16px !important;
-            height: 52px !important;
-          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -1095,9 +1087,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
 
         .header_img{
           position: absolute;
-          top: -20px;
+          top: -7px;
           width: 100%;
-          height: 120px;
+          height: 180px;
           object-fit: fill;
         }
         .header_details{
@@ -1398,10 +1390,6 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           }
         }
         @media print and (max-height: 170mm) {
-          .header_img {
-            top: -16px !important;
-            height: 52px !important;
-          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -1698,9 +1686,9 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
 
         .header_img{
           position: absolute;
-          top: -20px;
+          top: -7px;
           width: 100%;
-          height: 120px;
+          height: 180px;
           object-fit: fill;
         }
         .header_details{
