@@ -354,6 +354,10 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           }
         }
         @media print and (max-height: 170mm) {
+          .header_bar {
+            height: 18mm !important;
+            overflow: hidden !important;
+          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -654,18 +658,19 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           margin-right: 15px;
           color: #c1d1cf;
         }
+        .header_bar{
+          height: 72px;
+          overflow: hidden;
+        }
         .header_img{
-          position: relative;
           display: block;
           width: 100%;
-          height: 72px;
-          object-fit: cover;
-          object-position: top center;
+          height: auto;
         }
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: -20px; 
+          margin-top: 0px;
           margin-bottom: 4px;
         }
         .header_details div:first-child{
@@ -703,7 +708,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
         <div class="voucher-page">
         <header class="clearfix">
-            <img src="assets/images/header.png" class="header_img" />
+            <div class="header_bar">
+              <img src="assets/images/header.png" class="header_img" />
+            </div>
             <section class="header_details">
               <div>
                 <h2 class="name">Ariyabod Companies Group</h2>
