@@ -323,7 +323,8 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
         @media print and (min-height: 250mm) {
           .header_details {
-            margin-bottom: 6% !important;
+            margin-top: 0 !important;
+            margin-bottom: 4px !important;
           }
           .cash-receipt-page {
             break-before: auto;
@@ -338,7 +339,8 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
         @media print and (min-width: 280mm) and (max-height: 230mm) {
           .header_details {
-            margin-bottom: 4% !important;
+            margin-top: 0 !important;
+            margin-bottom: 4px !important;
           }
           .cash-receipt-page {
             break-before: auto;
@@ -353,11 +355,12 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
         @media print and (max-height: 170mm) {
           .header_img {
-            height: 64px !important;
+            top: -16px !important;
+            height: 52px !important;
           }
           .header_details {
-            margin-top: 68px !important;
-            margin-bottom: 4px !important;
+            margin-top: 0 !important;
+            margin-bottom: 2px !important;
           }
           .cash-receipt-page {
             break-before: page;
@@ -427,7 +430,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
 
         #logo img {
-          height: 80px;
+          height: 64px;
         }
 
         #company {
@@ -657,15 +660,16 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
         .header_img{
           position: absolute;
-          top: -10px;
+          top: -22px;
           width: 100%;
-          height: 200px;
+          height: 130px;
           object-fit: fill;
         }
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: 5%;
+          margin-top: 0;
+          margin-bottom: 4px;
         }
         .header_details div:first-child{
             margin-left: 12%;
