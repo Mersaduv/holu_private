@@ -631,28 +631,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
             }
         }
         </style>
-        <style type="text/css">
-          .cash-receipt-page {
-            page-break-before: always;
-            break-before: page;
-            page-break-after: avoid;
-            break-after: avoid;
-            width: 100%;
-            height: 138mm;
-            overflow: hidden;
-          }
-          .cash-receipt-page img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-          }
-          @media print {
-            header {
-              border-bottom: 0;
-            }
-          }
-        </style>
         <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
       </head>
       <body>
@@ -731,10 +709,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
             </div>
           </div>
 
-          <!-- <hr style="border: 2px solid #2c5f59;"/> -->
+          <hr style="border: 2px solid #2c5f59;"/>
 
         </main>
-        <div class="cash-receipt-page"><img src="cash_receipt.jpeg" alt="Cash receipt"></div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
