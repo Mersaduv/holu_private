@@ -306,55 +306,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         <style type="text/css">
 
         @page {
-          size: A5 portrait;
-          margin: 4mm;
-        }
-        .cash-receipt-page {
-          margin-top: 12px;
-          text-align: center;
-        }
-        .cash-receipt-page img {
-          width: 100%;
-          height: auto;
-        }
-        @media print {
-          html, body {
-            margin: 0 !important;
-            padding: 0 !important;
-            width: auto !important;
-          }
-          .voucher-page {
-            height: 200mm;
-            max-height: 200mm;
-            overflow: hidden;
-            break-after: page;
-            page-break-after: always;
-          }
-          .cash-receipt-page {
-            height: 200mm;
-            max-height: 200mm;
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
-            break-before: auto;
-            page-break-before: auto;
-            break-after: avoid;
-            page-break-after: avoid;
-            break-inside: avoid;
-            page-break-inside: avoid;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-          }
-          .cash-receipt-page img {
-            width: 140mm;
-            max-width: 100%;
-            max-height: 198mm;
-            height: auto;
-            object-fit: contain;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-          }
+          size: auto;
+          margin-top: 0%;
+          margin-bottom: 0%; 
         }
 
         html{
@@ -681,7 +635,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
       </head>
       <body>
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
-        <div class="voucher-page">
         <header class="clearfix">
             <img src="assets/images/header.png" class="header_img" />
             <section class="header_details">
@@ -757,12 +710,11 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           </div>
 
           <hr style="border: 2px solid #2c5f59;"/>
+          <div style="break-before:page;page-break-before:always;break-after:avoid;page-break-after:avoid;margin:0;padding:0;text-align:center;">
+            <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" style="width:100%;max-height:155mm;object-fit:contain;-webkit-print-color-adjust:exact;print-color-adjust:exact;" />
+          </div>
 
         </main>
-        </div>
-        <div class="cash-receipt-page">
-          <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" />
-        </div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
