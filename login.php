@@ -133,7 +133,7 @@ if(isset($_POST['submit'])){
                     </a>
                   </p>
                   <p class="text-muted">
-                    2021 &copy; All rights reserved by 
+                    2024 &copy; All rights reserved by 
                     <a href="http://www.ariyabod.af" class="font-weight-medium ml-1">Ariyabod
                     </a>
                   </p>

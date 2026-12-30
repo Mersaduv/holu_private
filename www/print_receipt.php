@@ -48,7 +48,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
 
     $invoices_id = $db->lastInsertId();
     if($customerProvince == 'Herat'){
-        $address = 'Bank-e Khon St. ,Shahid Sadeq 31, Herat, Afghanistan';
+        $address = 'Baq Azadi St, Beside Mahtab Road, Herat';
     }
     if($customerProvince == "Kabul"){
       $address = 'Ansari 1st Street, Haji Yaqoob Square, Kabul Afghanistan';
