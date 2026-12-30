@@ -119,77 +119,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           margin-top: 0%;
           margin-bottom: 0%; 
         }
-        .cash-receipt-page {
-          margin: 0;
-          padding: 0;
-          text-align: center;
-        }
-        .cash-receipt-page img {
-          width: 100%;
-          height: auto;
-          -webkit-print-color-adjust: exact;
-          print-color-adjust: exact;
-        }
-        @media print and (min-height: 250mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 3mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 72mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (min-width: 280mm) and (max-height: 230mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 2mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 48mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (max-height: 170mm) {
-          .header_bar {
-            height: 18mm !important;
-            overflow: hidden !important;
-          }
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 2px !important;
-          }
-          .signature tbody tr td {
-            height: 34px !important;
-          }
-          .cash-receipt-page {
-            break-before: page;
-            page-break-before: always;
-            break-after: avoid;
-            page-break-after: avoid;
-            break-inside: avoid;
-            page-break-inside: avoid;
-            margin: 0;
-            overflow: hidden;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 120mm;
-            object-fit: contain;
-          }
-        }
         html{
             background-color: #FFFFFF; 
             margin: 0px;  /* this affects the margin on the html before sending to printer */
@@ -237,7 +166,7 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         }
 
         #logo img {
-          height: 64px;
+          height: 80px;
         }
 
         #company {
@@ -461,18 +390,16 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           text-align: center;
         }
 
-        .header_bar{
-          height: 72px;
-          overflow: hidden;
-        }
         .header_img{
-          display: block;
+          position: absolute;
+          top: -7px;
           width: 100%;
-          height: auto;
+          height: 180px;
+          object-fit: fill;
         }
         .header_details{
-          margin-top: 0;
-          margin-bottom: 6px;
+          margin-top: 5%;
+          margin-bottom: 20%;
         }
         .header_details #company{
           margin-left: 12%;
@@ -520,11 +447,8 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       </head>
       <body>
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
-        <div class="voucher-page">
         <header class="clearfix">
-          <div class="header_bar">
-            <img src="assets/images/header.png" class="header_img" />
-          </div>
+          <img src="assets/images/header.png" class="header_img" />
           <section class="header_details">
 
             <div id="logo">
@@ -589,10 +513,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
         </main>
-        </div>
-        <div class="cash-receipt-page">
-          <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" />
-        </div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
@@ -600,20 +520,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        (function () {
-          function startPrint() {
-            setTimeout(function () { window.print(); }, 200);
-          }
-          var receipt = document.querySelector('img[src*="cash_receipt"]');
-          if (receipt && !receipt.complete) {
-            receipt.addEventListener('load', startPrint);
-            receipt.addEventListener('error', startPrint);
-          } else if (document.readyState === 'complete') {
-            startPrint();
-          } else {
-            window.addEventListener('load', startPrint);
-          }
-        })();
+        setTimeout(function () { 
+          window.print(); 
+        }, 300);
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
@@ -755,77 +664,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           margin-top: 0%;
           margin-bottom: 0%; 
         }
-        .cash-receipt-page {
-          margin: 0;
-          padding: 0;
-          text-align: center;
-        }
-        .cash-receipt-page img {
-          width: 100%;
-          height: auto;
-          -webkit-print-color-adjust: exact;
-          print-color-adjust: exact;
-        }
-        @media print and (min-height: 250mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 3mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 72mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (min-width: 280mm) and (max-height: 230mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 2mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 48mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (max-height: 170mm) {
-          .header_bar {
-            height: 18mm !important;
-            overflow: hidden !important;
-          }
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 2px !important;
-          }
-          .signature tbody tr td {
-            height: 34px !important;
-          }
-          .cash-receipt-page {
-            break-before: page;
-            page-break-before: always;
-            break-after: avoid;
-            page-break-after: avoid;
-            break-inside: avoid;
-            page-break-inside: avoid;
-            margin: 0;
-            overflow: hidden;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 120mm;
-            object-fit: contain;
-          }
-        }
         html{
             background-color: #FFFFFF; 
             margin: 0px;  /* this affects the margin on the html before sending to printer */
@@ -873,7 +711,7 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         }
 
         #logo img {
-          height: 64px;
+          height: 80px;
         }
 
         #company {
@@ -1097,18 +935,16 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           text-align: center;
         }
 
-        .header_bar{
-          height: 72px;
-          overflow: hidden;
-        }
         .header_img{
-          display: block;
+          position: absolute;
+          top: -7px;
           width: 100%;
-          height: auto;
+          height: 180px;
+          object-fit: fill;
         }
         .header_details{
-          margin-top: 0;
-          margin-bottom: 6px;
+          margin-top: 5%;
+          margin-bottom: 20%;
         }
         .header_details #company{
           margin-left: 12%;
@@ -1148,11 +984,8 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       </head>
       <body>
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
-        <div class="voucher-page">
         <header class="clearfix">
-          <div class="header_bar">
-            <img src="assets/images/header.png" class="header_img" />
-          </div>
+          <img src="assets/images/header.png" class="header_img" />
           <section class="header_details">
 
             <div id="logo">
@@ -1217,10 +1050,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
         </main>
-        </div>
-        <div class="cash-receipt-page">
-          <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" />
-        </div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
@@ -1228,20 +1057,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        (function () {
-          function startPrint() {
-            setTimeout(function () { window.print(); }, 200);
-          }
-          var receipt = document.querySelector('img[src*="cash_receipt"]');
-          if (receipt && !receipt.complete) {
-            receipt.addEventListener('load', startPrint);
-            receipt.addEventListener('error', startPrint);
-          } else if (document.readyState === 'complete') {
-            startPrint();
-          } else {
-            window.addEventListener('load', startPrint);
-          }
-        })();
+        setTimeout(function () { 
+          window.print(); 
+        }, 300);
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
@@ -1362,77 +1180,6 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           margin-top: 0%;
           margin-bottom: 0%; 
         }
-        .cash-receipt-page {
-          margin: 0;
-          padding: 0;
-          text-align: center;
-        }
-        .cash-receipt-page img {
-          width: 100%;
-          height: auto;
-          -webkit-print-color-adjust: exact;
-          print-color-adjust: exact;
-        }
-        @media print and (min-height: 250mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 3mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 72mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (min-width: 280mm) and (max-height: 230mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 2mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 48mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (max-height: 170mm) {
-          .header_bar {
-            height: 18mm !important;
-            overflow: hidden !important;
-          }
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 2px !important;
-          }
-          .signature tbody tr td {
-            height: 34px !important;
-          }
-          .cash-receipt-page {
-            break-before: page;
-            page-break-before: always;
-            break-after: avoid;
-            page-break-after: avoid;
-            break-inside: avoid;
-            page-break-inside: avoid;
-            margin: 0;
-            overflow: hidden;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 120mm;
-            object-fit: contain;
-          }
-        }
         html{
             background-color: #FFFFFF; 
             margin: 0px;  /* this affects the margin on the html before sending to printer */
@@ -1480,7 +1227,7 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
         }
 
         #logo img {
-          height: 64px;
+          height: 80px;
         }
 
         #company {
@@ -1704,18 +1451,16 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           text-align: center;
         }
 
-        .header_bar{
-          height: 72px;
-          overflow: hidden;
-        }
         .header_img{
-          display: block;
+          position: absolute;
+          top: -7px;
           width: 100%;
-          height: auto;
+          height: 180px;
+          object-fit: fill;
         }
         .header_details{
-          margin-top: 0;
-          margin-bottom: 6px;
+          margin-top: 5%;
+          margin-bottom: 20%;
         }
         .header_details #company{
           margin-left: 12%;
@@ -1754,11 +1499,8 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
       </head>
       <body>
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
-        <div class="voucher-page">
         <header class="clearfix">
-          <div class="header_bar">
-            <img src="assets/images/header.png" class="header_img" />
-          </div>
+          <img src="assets/images/header.png" class="header_img" />
           <section class="header_details">
 
             <div id="logo">
@@ -1823,10 +1565,6 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
         </main>
-        </div>
-        <div class="cash-receipt-page">
-          <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" />
-        </div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
@@ -1834,20 +1572,9 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        (function () {
-          function startPrint() {
-            setTimeout(function () { window.print(); }, 200);
-          }
-          var receipt = document.querySelector('img[src*="cash_receipt"]');
-          if (receipt && !receipt.complete) {
-            receipt.addEventListener('load', startPrint);
-            receipt.addEventListener('error', startPrint);
-          } else if (document.readyState === 'complete') {
-            startPrint();
-          } else {
-            window.addEventListener('load', startPrint);
-          }
-        })();
+        setTimeout(function () { 
+          window.print(); 
+        }, 300);
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();

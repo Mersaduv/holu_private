@@ -310,74 +310,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           margin-top: 0%;
           margin-bottom: 0%; 
         }
-        .cash-receipt-page {
-          margin: 0;
-          padding: 0;
-          text-align: center;
-        }
-        .cash-receipt-page img {
-          width: 100%;
-          height: auto;
-          -webkit-print-color-adjust: exact;
-          print-color-adjust: exact;
-        }
-        @media print and (min-height: 250mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 3mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 72mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (min-width: 280mm) and (max-height: 230mm) {
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 4px !important;
-          }
-          .cash-receipt-page {
-            break-before: auto;
-            page-break-before: auto;
-            margin-top: 2mm;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 48mm;
-            object-fit: contain;
-          }
-        }
-        @media print and (max-height: 170mm) {
-          .header_bar {
-            height: 18mm !important;
-            overflow: hidden !important;
-          }
-          .header_details {
-            margin-top: 0 !important;
-            margin-bottom: 2px !important;
-          }
-          .cash-receipt-page {
-            break-before: page;
-            page-break-before: always;
-            break-after: avoid;
-            page-break-after: avoid;
-            break-inside: avoid;
-            page-break-inside: avoid;
-            margin: 0;
-            overflow: hidden;
-          }
-          .cash-receipt-page img {
-            width: 100%;
-            max-height: 120mm;
-            object-fit: contain;
-          }
-        }
 
         html{
             background-color: #FFFFFF; 
@@ -430,7 +362,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         }
 
         #logo img {
-          height: 64px;
+          height: 80px;
         }
 
         #company {
@@ -658,20 +590,17 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           margin-right: 15px;
           color: #c1d1cf;
         }
-        .header_bar{
-          height: 72px;
-          overflow: hidden;
-        }
         .header_img{
-          display: block;
+          position: absolute;
+          top: -10px;
           width: 100%;
-          height: auto;
+          height: 200px;
+          object-fit: fill;
         }
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: 0px;
-          margin-bottom: 4px;
+          margin-top: 5%;
         }
         .header_details div:first-child{
             margin-left: 12%;
@@ -706,11 +635,8 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
       </head>
       <body>
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
-        <div class="voucher-page">
         <header class="clearfix">
-            <div class="header_bar">
-              <img src="assets/images/header.png" class="header_img" />
-            </div>
+            <img src="assets/images/header.png" class="header_img" />
             <section class="header_details">
               <div>
                 <h2 class="name">Ariyabod Companies Group</h2>
@@ -736,7 +662,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
 
             <div id="client" style="line-height: 1.5;">
               <h2 class="name">Contact Details</h2>
-              <div style="white-space:nowrap;">
+              <div>
                 <i class="fas fa-map-marker-alt"></i>
                 Address: <?php echo $address; ?>
               </div>
@@ -786,10 +712,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           <hr style="border: 2px solid #2c5f59;"/>
 
         </main>
-        </div>
-        <div class="cash-receipt-page">
-          <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" />
-        </div>
       </body>
       <!-- Vendor js -->
       <script src="assets/js/vendor.min.js"></script>
@@ -797,20 +719,9 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
 
-        (function () {
-          function startPrint() {
-            setTimeout(function () { window.print(); }, 200);
-          }
-          var receipt = document.querySelector('img[src*="cash_receipt"]');
-          if (receipt && !receipt.complete) {
-            receipt.addEventListener('load', startPrint);
-            receipt.addEventListener('error', startPrint);
-          } else if (document.readyState === 'complete') {
-            startPrint();
-          } else {
-            window.addEventListener('load', startPrint);
-          }
-        })();
+        setTimeout(function () { 
+          window.print(); 
+        }, 300);
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
