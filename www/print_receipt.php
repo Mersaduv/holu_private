@@ -655,16 +655,15 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
           color: #c1d1cf;
         }
         .header_img{
-          position: absolute;
-          top: -10px;
+          position: relative;
+          display: block;
           width: 100%;
-          height: 200px;
-          object-fit: fill;
+          height: auto;
         }
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: 0;
+          margin-top: 8px;
           margin-bottom: 4px;
         }
         .header_details div:first-child{

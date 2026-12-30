@@ -458,14 +458,13 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         }
 
         .header_img{
-          position: absolute;
-          top: -7px;
+          position: relative;
+          display: block;
           width: 100%;
-          height: 180px;
-          object-fit: fill;
+          height: auto;
         }
         .header_details{
-          margin-top: 0;
+          margin-top: 8px;
           margin-bottom: 6px;
         }
         .header_details #company{
@@ -1086,14 +1085,13 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         }
 
         .header_img{
-          position: absolute;
-          top: -7px;
+          position: relative;
+          display: block;
           width: 100%;
-          height: 180px;
-          object-fit: fill;
+          height: auto;
         }
         .header_details{
-          margin-top: 0;
+          margin-top: 8px;
           margin-bottom: 6px;
         }
         .header_details #company{
@@ -1685,14 +1683,13 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
         }
 
         .header_img{
-          position: absolute;
-          top: -7px;
+          position: relative;
+          display: block;
           width: 100%;
-          height: 180px;
-          object-fit: fill;
+          height: auto;
         }
         .header_details{
-          margin-top: 0;
+          margin-top: 8px;
           margin-bottom: 6px;
         }
         .header_details #company{
