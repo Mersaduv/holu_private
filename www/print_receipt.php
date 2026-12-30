@@ -665,7 +665,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
         .header_details{
           display: flex;
           justify-content: space-between;
-          margin-top: 0px;
+          margin-top: -20px; 
           margin-bottom: 4px;
         }
         .header_details div:first-child{
