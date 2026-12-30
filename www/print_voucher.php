@@ -512,7 +512,7 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
               </div>
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
-          <div style="margin-top:12px;text-align:center;">
+          <div style="margin-top:12px;text-align:center;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;">
             <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" style="width:100%;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact;" />
           </div>
         </main>
@@ -523,9 +523,20 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        setTimeout(function () { 
-          window.print(); 
-        }, 300);
+        (function () {
+          function startPrint() {
+            setTimeout(function () { window.print(); }, 200);
+          }
+          var receipt = document.querySelector('img[src*="cash_receipt"]');
+          if (receipt && !receipt.complete) {
+            receipt.addEventListener('load', startPrint);
+            receipt.addEventListener('error', startPrint);
+          } else if (document.readyState === 'complete') {
+            startPrint();
+          } else {
+            window.addEventListener('load', startPrint);
+          }
+        })();
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
@@ -1052,7 +1063,7 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
               </div>
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
-          <div style="margin-top:12px;text-align:center;">
+          <div style="margin-top:12px;text-align:center;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;">
             <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" style="width:100%;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact;" />
           </div>
         </main>
@@ -1063,9 +1074,20 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        setTimeout(function () { 
-          window.print(); 
-        }, 300);
+        (function () {
+          function startPrint() {
+            setTimeout(function () { window.print(); }, 200);
+          }
+          var receipt = document.querySelector('img[src*="cash_receipt"]');
+          if (receipt && !receipt.complete) {
+            receipt.addEventListener('load', startPrint);
+            receipt.addEventListener('error', startPrint);
+          } else if (document.readyState === 'complete') {
+            startPrint();
+          } else {
+            window.addEventListener('load', startPrint);
+          }
+        })();
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
@@ -1570,7 +1592,7 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
               </div>
             </section>
           <hr style="border: 2px solid #2c5f59;"/>
-          <div style="margin-top:12px;text-align:center;">
+          <div style="margin-top:12px;text-align:center;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;">
             <img src="assets/images/cash_receipt.jpeg" alt="روش های پرداخت پول انترنت در آریابد" style="width:100%;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact;" />
           </div>
         </main>
@@ -1581,9 +1603,20 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
       <script src="assets/libs/peity/jquery.peity.min.js"></script>
       <script type="text/javascript">
       
-        setTimeout(function () { 
-          window.print(); 
-        }, 300);
+        (function () {
+          function startPrint() {
+            setTimeout(function () { window.print(); }, 200);
+          }
+          var receipt = document.querySelector('img[src*="cash_receipt"]');
+          if (receipt && !receipt.complete) {
+            receipt.addEventListener('load', startPrint);
+            receipt.addEventListener('error', startPrint);
+          } else if (document.readyState === 'complete') {
+            startPrint();
+          } else {
+            window.addEventListener('load', startPrint);
+          }
+        })();
 
         window.onafterprint = function(){
           invoices_id = $("#invoices_id").val();
