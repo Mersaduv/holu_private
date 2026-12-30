@@ -359,10 +359,6 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
             margin-top: 68px !important;
             margin-bottom: 4px !important;
           }
-          .voucher-page {
-            max-height: 132mm;
-            overflow: hidden;
-          }
           .cash-receipt-page {
             break-before: page;
             page-break-before: always;
@@ -732,7 +728,7 @@ if(isset($_GET['incomes_id']) AND !empty($_GET['incomes_id'])){
 
             <div id="client" style="line-height: 1.5;">
               <h2 class="name">Contact Details</h2>
-              <div>
+              <div style="white-space:nowrap;">
                 <i class="fas fa-map-marker-alt"></i>
                 Address: <?php echo $address; ?>
               </div>

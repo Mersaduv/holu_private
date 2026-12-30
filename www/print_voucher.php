@@ -171,10 +171,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           .signature tbody tr td {
             height: 34px !important;
           }
-          .voucher-page {
-            max-height: 132mm;
-            overflow: hidden;
-          }
           .cash-receipt-page {
             break-before: page;
             page-break-before: always;
@@ -804,10 +800,6 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           .signature tbody tr td {
             height: 34px !important;
           }
-          .voucher-page {
-            max-height: 132mm;
-            overflow: hidden;
-          }
           .cash-receipt-page {
             break-before: page;
             page-break-before: always;
@@ -1407,10 +1399,6 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           }
           .signature tbody tr td {
             height: 34px !important;
-          }
-          .voucher-page {
-            max-height: 132mm;
-            overflow: hidden;
           }
           .cash-receipt-page {
             break-before: page;
