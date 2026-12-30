@@ -163,6 +163,10 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           }
         }
         @media print and (max-height: 170mm) {
+          .header_bar {
+            height: 18mm !important;
+            overflow: hidden !important;
+          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -457,16 +461,17 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           text-align: center;
         }
 
+        .header_bar{
+          height: 72px;
+          overflow: hidden;
+        }
         .header_img{
-          position: relative;
           display: block;
           width: 100%;
-          height: 72px;
-          object-fit: cover;
-          object-position: top center;
+          height: auto;
         }
         .header_details{
-          margin-top: 6px;
+          margin-top: 0;
           margin-bottom: 6px;
         }
         .header_details #company{
@@ -517,7 +522,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
         <div class="voucher-page">
         <header class="clearfix">
-          <img src="assets/images/header.png" class="header_img" />
+          <div class="header_bar">
+            <img src="assets/images/header.png" class="header_img" />
+          </div>
           <section class="header_details">
 
             <div id="logo">
@@ -792,6 +799,10 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           }
         }
         @media print and (max-height: 170mm) {
+          .header_bar {
+            height: 18mm !important;
+            overflow: hidden !important;
+          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -1086,16 +1097,17 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
           text-align: center;
         }
 
+        .header_bar{
+          height: 72px;
+          overflow: hidden;
+        }
         .header_img{
-          position: relative;
           display: block;
           width: 100%;
-          height: 72px;
-          object-fit: cover;
-          object-position: top center;
+          height: auto;
         }
         .header_details{
-          margin-top: 6px;
+          margin-top: 0;
           margin-bottom: 6px;
         }
         .header_details #company{
@@ -1138,7 +1150,9 @@ if(isset($_GET['expenses_id']) AND !empty($_GET['expenses_id'])){
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
         <div class="voucher-page">
         <header class="clearfix">
-          <img src="assets/images/header.png" class="header_img" />
+          <div class="header_bar">
+            <img src="assets/images/header.png" class="header_img" />
+          </div>
           <section class="header_details">
 
             <div id="logo">
@@ -1392,6 +1406,10 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           }
         }
         @media print and (max-height: 170mm) {
+          .header_bar {
+            height: 18mm !important;
+            overflow: hidden !important;
+          }
           .header_details {
             margin-top: 0 !important;
             margin-bottom: 2px !important;
@@ -1686,16 +1704,17 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
           text-align: center;
         }
 
+        .header_bar{
+          height: 72px;
+          overflow: hidden;
+        }
         .header_img{
-          position: relative;
           display: block;
           width: 100%;
-          height: 72px;
-          object-fit: cover;
-          object-position: top center;
+          height: auto;
         }
         .header_details{
-          margin-top: 6px;
+          margin-top: 0;
           margin-bottom: 6px;
         }
         .header_details #company{
@@ -1737,7 +1756,9 @@ else if(isset($_GET['transfer_id']) AND !empty($_GET['transfer_id']))
         <input type="hidden" id="invoices_id" value="<?php echo $invoices_id; ?>">
         <div class="voucher-page">
         <header class="clearfix">
-          <img src="assets/images/header.png" class="header_img" />
+          <div class="header_bar">
+            <img src="assets/images/header.png" class="header_img" />
+          </div>
           <section class="header_details">
 
             <div id="logo">
